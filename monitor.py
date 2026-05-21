@@ -60,7 +60,7 @@ def verificar_uma_vez():
     else:
         logging.info(f"Sem aumento de usinas em alerta: {alerta_atual} (anterior: {ultimo_alerta})")
 
-    # 5. Salva sempre
+    # Salva sempre
     salvar_estado(valor_atual, alerta_atual)
 
 
